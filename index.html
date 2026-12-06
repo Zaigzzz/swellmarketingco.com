@@ -53,7 +53,7 @@ fbq('init','1502292635166346');fbq('track','PageView');
   header.scrolled{background:rgba(5,7,11,.78);backdrop-filter:blur(14px) saturate(140%);border-color:var(--line)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
   .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.2rem;letter-spacing:-.02em}
-  .logo img{height:52px;width:auto;display:block}
+  .logo img{height:58px;width:auto;display:block}
   nav{display:flex;align-items:center;gap:30px;font-size:.92rem;color:#c5cddb}
   nav a:not(.btn){position:relative}
   nav a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .3s}
@@ -179,7 +179,7 @@ fbq('init','1502292635166346');fbq('track','PageView');
   /* about */
   .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
   .portrait{aspect-ratio:4/5;border-radius:22px;background:linear-gradient(160deg,#16233b,#0a0f18);border:1px solid var(--line2);display:grid;place-items:center;position:relative;overflow:hidden}
-  .portrait .mark{width:78%;height:auto;filter:drop-shadow(0 10px 40px rgba(47,128,255,.35))}
+  .portrait img.mark{position:static;inset:auto;width:80%;height:auto;object-fit:contain;margin-bottom:22%;filter:drop-shadow(0 10px 40px rgba(47,128,255,.35))}
   .shot .thumb.vid{background:radial-gradient(circle at 50% 40%,#16233b,#05070b 75%)}
   .shot .thumb.vid video{position:absolute;top:0;left:50%;transform:translateX(-50%);height:100%;width:auto;max-width:none}
   .shot .thumb.mock{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:12px;background:radial-gradient(120% 90% at 50% 0%,#14284d,#070b12 70%);color:#fff;font-size:.78rem}
@@ -266,7 +266,7 @@ fbq('init','1502292635166346');fbq('track','PageView');
 
   @media (max-width:960px){
     nav a:not(.btn){display:none}
-    .logo img{height:42px}
+    .logo img{height:48px}
     .hero{padding:130px 0 80px}
     .hero .wrap,.split,.about,.final .wrap{grid-template-columns:1fr;gap:48px}
     .phone{width:270px}
