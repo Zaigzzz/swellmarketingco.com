@@ -173,6 +173,19 @@ fbq('init','1502292635166346');fbq('track','PageView');
   /* about */
   .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
   .portrait{aspect-ratio:4/5;border-radius:22px;background:linear-gradient(160deg,#16233b,#0a0f18);border:1px solid var(--line2);display:grid;place-items:center;position:relative;overflow:hidden}
+  .portrait .mark{width:46%;height:auto;filter:drop-shadow(0 10px 40px rgba(47,128,255,.45))}
+  .shot .thumb.vid{background:radial-gradient(circle at 50% 40%,#16233b,#05070b 75%)}
+  .shot .thumb.vid video{position:absolute;top:0;left:50%;transform:translateX(-50%);height:100%;width:auto;max-width:none}
+  .shot .thumb.mock{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:12px;background:radial-gradient(120% 90% at 50% 0%,#14284d,#070b12 70%);color:#fff;font-size:.78rem}
+  .mock-n{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:10px 12px}
+  .mock-n i{flex:0 0 26px;height:26px;border-radius:7px;background:var(--blue);display:grid;place-items:center;font-style:normal;font-weight:900}
+  .mock-n b{display:flex;justify-content:space-between;font-size:.68rem;color:#a9b8d4;font-weight:600}
+  .mock-n,.mock-sheet{width:100%}
+  .mock-n>div{flex:1}
+  .mock-sheet{border:1px solid var(--line2);border-radius:10px;overflow:hidden;background:rgba(5,7,11,.6)}
+  .mock-sheet>div{display:grid;grid-template-columns:1.1fr 1fr 1fr .9fr;padding:6px 10px;border-top:1px solid var(--line);color:#c5cddb;font-size:.72rem}
+  .mock-sheet>div:first-child{border-top:0;color:var(--dim);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.62rem}
+  .mock-sheet .st-ok{color:#35d07f}
   .portrait span{font-size:6rem;font-weight:900;letter-spacing:-.05em;color:rgba(47,128,255,.5)}
   .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .portrait .tag{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(5,7,11,.7);backdrop-filter:blur(10px);border:1px solid var(--line2);border-radius:12px;padding:12px 16px;font-size:.88rem}
@@ -458,9 +471,12 @@ fbq('init','1502292635166346');fbq('track','PageView');
 <section id="about" class="divider">
   <div class="wrap about">
     <div class="portrait rv">
-      <!-- Add your photo: <img src="nicholas.jpg" alt="Nicholas Fiorentino"> -->
-      <span>NF</span>
-      <div class="tag"><b>Nicholas Fiorentino</b>Founder · Electrician · Shirley, NY</div>
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M6 24c4 0 4-5 8-5s4 5 8 5 4-5 8-5 4 5 4 5" fill="none" stroke="#2f80ff" stroke-width="3" stroke-linecap="round"/>
+        <path d="M6 30c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 4 4" fill="none" stroke="#5aa2ff" stroke-opacity=".45" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="29" cy="12" r="3.2" fill="#5aa2ff"/>
+      </svg>
+      <div class="tag"><b>Swell Marketing</b>Founder-run · Electrician · Shirley, NY</div>
     </div>
     <div>
       <div class="eyebrow rv">Who you'll be working with</div>
@@ -480,13 +496,28 @@ fbq('init','1502292635166346');fbq('track','PageView');
 <section id="work" class="divider">
   <div class="wrap">
     <div class="eyebrow rv">Work</div>
-    <h2 class="rv">Sites I've built<br><span class="accent">for local businesses.</span></h2>
-    <p class="sub rv">Tap any of them to see it live.</p>
-    <!-- Swap each card: href = live URL, img = screenshot, name + trade/town -->
+    <h2 class="rv">Recent builds<br><span class="accent">for local businesses.</span></h2>
+    <p class="sub rv">Real work, live right now. Tap the site to see it for yourself.</p>
     <div class="work">
-      <a class="shot rv" href="#" target="_blank" rel="noopener"><div class="thumb">Screenshot coming soon</div><div class="meta"><div><h3>Project name</h3><p>Trade · Town</p></div><svg><use href="#i-arrow"/></svg></div></a>
-      <a class="shot rv" style="--d:.08s" href="#" target="_blank" rel="noopener"><div class="thumb">Screenshot coming soon</div><div class="meta"><div><h3>Project name</h3><p>Trade · Town</p></div><svg><use href="#i-arrow"/></svg></div></a>
-      <a class="shot rv" style="--d:.16s" href="#" target="_blank" rel="noopener"><div class="thumb">Screenshot coming soon</div><div class="meta"><div><h3>Project name</h3><p>Trade · Town</p></div><svg><use href="#i-arrow"/></svg></div></a>
+      <a class="shot rv" href="https://elsyprofessionalcleaning.com" target="_blank" rel="noopener">
+        <div class="thumb"><img src="assets/work/elsy-cleaning.jpg" alt="Elsy Professional Cleaning website homepage" loading="lazy" width="1100" height="756"></div>
+        <div class="meta"><div><h3>Elsy Professional Cleaning</h3><p>Website · Suffolk &amp; Nassau, NY</p></div><svg><use href="#i-arrow"/></svg></div>
+      </a>
+      <a class="shot rv" style="--d:.08s" href="#start">
+        <div class="thumb mock">
+          <div class="mock-n"><i>S</i><div><b><span>New lead</span><span>now</span></b>Roof repair quote · Mastic Beach</div></div>
+          <div class="mock-sheet">
+            <div><span>Name</span><span>Trade</span><span>Town</span><span>Status</span></div>
+            <div><span>Mike R.</span><span>Roofing</span><span>Mastic</span><span class="st-ok">Called</span></div>
+            <div><span>Dana P.</span><span>HVAC</span><span>Shirley</span><span class="st-ok">Booked</span></div>
+          </div>
+        </div>
+        <div class="meta"><div><h3>Instant lead alerts</h3><p>Form → phone alert + lead sheet in seconds</p></div><svg><use href="#i-arrow"/></svg></div>
+      </a>
+      <div class="shot rv" style="--d:.16s">
+        <div class="thumb vid"><video src="assets/work/northside_coffee_preview.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Cinematic 3D product ad for a coffee brand"></video></div>
+        <div class="meta"><div><h3>3D product ad</h3><p>Cinematic video ad · Reels &amp; Stories</p></div><svg><use href="#i-cam"/></svg></div>
+      </div>
     </div>
   </div>
 </section>
